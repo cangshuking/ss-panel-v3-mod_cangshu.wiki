@@ -10,3 +10,8 @@
 `$this->get('/getpcclient', 'App\Controllers\ClientController:getpcclient');`
 
 `$this->get('/getsstap', 'App\Controllers\ClientController:getsstap');`
+### 6. 修改下载地址
+ssrwin:
+`/user/getssrwin`
+sstap"
+`/user/getsstap`
