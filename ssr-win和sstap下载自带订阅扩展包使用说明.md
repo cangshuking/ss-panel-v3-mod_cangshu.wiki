@@ -4,10 +4,7 @@
 ### 4. `chmod -R 777 网站目录/public/downloads`
 ### 5. 修改文件`/config/route.php`
 在
-`$app->group('/user', function () {
-`
+`$app->group('/user', function () {`
 下添加
-`
-$this->get('/getpcclient', 'App\Controllers\ClientController:getpcclient');
-$this->get('/getsstap', 'App\Controllers\ClientController:getsstap');
-`
+`$this->get('/getpcclient', 'App\Controllers\ClientController:getpcclient');`
+`$this->get('/getsstap', 'App\Controllers\ClientController:getsstap');`
