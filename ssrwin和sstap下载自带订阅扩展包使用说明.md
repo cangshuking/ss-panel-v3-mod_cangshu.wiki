@@ -14,5 +14,5 @@
 ssrwin:
 `/user/getssrwin`
 
-sstap"
+sstap:
 `/user/getsstap`
