@@ -6,5 +6,7 @@
 在
 `$app->group('/user', function () {`
 下添加
+
 `$this->get('/getpcclient', 'App\Controllers\ClientController:getpcclient');`
+
 `$this->get('/getsstap', 'App\Controllers\ClientController:getsstap');`
